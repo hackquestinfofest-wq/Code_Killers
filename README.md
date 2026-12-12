@@ -8,7 +8,7 @@ In PowerShell from the outputs directory, run the command below if the server ha
 ..\work\venv\Scripts\python.exe server.py
 ```
 
-Open http://127.0.0.1:4173/ for public reporting and http://127.0.0.1:4173/#officer for the dashboard. Use the same URL in separate browser profiles for the two officers. Both share this server. This loopback demo has no external dispatch connection. To use separate phones, host the entire Python app behind HTTPS with persistent private storage. Serving only dist omits the APIs.
+Open http://127.0.0.1:4173/ for public reporting and http://127.0.0.1:4173/#officer for the dashboard.  Use the same URL in separate browser profiles for the two officers. Both share this server. For Live Demo Video use :https://youtu.be/H_bq_gCZl_o  This loopback demo has no external dispatch connection. To use separate phones, host the entire Python app behind HTTPS with persistent private storage. Serving only dist omits the APIs.
 
 ## Install from the archive
 
